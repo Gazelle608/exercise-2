@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Profile Card</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="cyber-grid"></div>
+    <div class="cyber-grid-overlay"></div>
+    
+    <div id="profileCard">
+        <div class="cyber-border">
+            <div class="glow-effect"></div>
+            <img id="profileImage" src="https://placehold.co/100x100" alt="Profile Image">
+        </div>
+        
+        <h2 id="profileName" class="cyber-text">James Bond</h2>
+        <p id="profileRole" class="cyber-subtitle">SOFTWARE DEVELOPER</p>
+        <p id="profileBio" class="cyber-bio">PASSIONATE ABOUT CODING AND LEARNING NEW TECHNOLOGIES</p>
+        
+        <div class="button-container">
+            <button id="updateNameBtn" class="cyber-button">
+                <span class="btn-text">UPDATE NAME</span>
+                <span class="btn-glow"></span>
+            </button>
+            <button id="updateRoleBtn" class="cyber-button">
+                <span class="btn-text">UPDATE ROLE</span>
+                <span class="btn-glow"></span>
+            </button>
+            <button id="toggleStatusBtn" class="cyber-button">
+                <span class="btn-text">TOGGLE ACTIVE STATUS</span>
+                <span class="btn-glow"></span>
+            </button>
+            <button id="changeImageBtn" class="cyber-button">
+                <span class="btn-text">CHANGE IMAGE</span>
+                <span class="btn-glow"></span>
+            </button>
+        </div>
+        
+        <div class="scan-line"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
